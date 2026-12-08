@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#0f4c81" />
+<title>Generator Jadwal Piket | SPKLU NTB</title>
+<link rel="stylesheet" href="style.css" />
+<script src="schedule-core.js" defer></script>
+<script src="admin.js" defer></script>
+</head>
+<body class="admin-page">
+<main class="admin-shell">
+  <header class="admin-header">
+    <div><p class="eyebrow">SPKLU PLN SERVICES NTB</p><h1>Generator Jadwal Piket</h1><p class="muted">Rotasi mingguan otomatis untuk dua teknisi.</p></div>
+    <a class="text-link" href="index.html">← Kembali ke Helpdesk</a>
+  </header>
+  <section class="panel">
+    <h2>Konfigurasi rotasi</h2>
+    <div class="form-grid">
+      <label>Teknisi pertama <input id="tech1" value="Islah" maxlength="60" /></label>
+      <label>Nomor WhatsApp teknisi pertama <input id="phone1" value="6283119911807" inputmode="numeric" placeholder="628xxxxxxxxxx" /></label>
+      <label>Teknisi kedua <input id="tech2" value="Ilham" maxlength="60" /></label>
+      <label>Nomor WhatsApp teknisi kedua <input id="phone2" inputmode="numeric" placeholder="628xxxxxxxxxx" /></label>
+      <label>Tanggal Senin acuan <input id="anchorDate" type="date" value="2026-12-07" /></label>
+      <label>Tanggal mulai jadwal <input id="startDate" type="date" value="2026-12-01" /></label>
+      <label>Tanggal akhir jadwal <input id="endDate" type="date" value="2027-12-31" /></label>
+      <label>Jam mulai shift <input id="shiftStart" type="time" value="00:00" /></label>
+      <label>Jam selesai shift <input id="shiftEnd" type="time" value="23:59" /></label>
+    </div>
+    <div class="notice"><strong>Aturan rotasi:</strong> Teknisi pertama bertugas pada minggu yang memuat tanggal Senin acuan. Minggu berikutnya teknisi kedua bertugas. Pola berulang setiap 7 hari. Jadwal menggunakan WITA (Asia/Makassar).</div>
+    <div id="validation" class="validation" role="status" aria-live="polite"></div>
+    <div class="button-row"><button id="generateBtn" class="primary-button" type="button">Generate jadwal</button><button id="downloadBtn" class="secondary-button" type="button" disabled>Unduh jadwal.csv</button></div>
+  </section>
+  <section class="panel">
+    <div class="section-heading"><div><h2>Pratinjau jadwal</h2><p class="muted">Ringkasan rotasi dan daftar tanggal yang dihasilkan.</p></div><span id="rowCount" class="count-pill">Belum dibuat</span></div>
+    <div id="summary" class="summary-grid"></div>
+    <div class="table-wrap"><table><thead><tr><th>Tanggal</th><th>Hari</th><th>Jam</th><th>Teknisi piket</th><th>Nomor WhatsApp</th></tr></thead><tbody id="previewBody"><tr><td colspan="5" class="empty">Klik Generate jadwal untuk melihat hasil.</td></tr></tbody></table></div>
+  </section>
+  <section class="panel instructions">
+    <h2>Cara menerapkan jadwal ke Helpdesk QR</h2>
+    <ol>
+      <li>Isi nomor WhatsApp kedua teknisi dengan format internasional, diawali <code>62</code> tanpa tanda plus.</li>
+      <li>Klik <strong>Generate jadwal</strong>, periksa pratinjau, lalu klik <strong>Unduh jadwal.csv</strong>.</li>
+      <li>Unggah file hasil unduhan untuk menggantikan <code>jadwal.csv</code> di root repository GitHub.</li>
+      <li>Tunggu GitHub Pages selesai memperbarui situs, lalu uji QR Helpdesk.</li>
+    </ol>
+    <p class="warning-note">Halaman admin ini berjalan di browser dan tidak menulis langsung ke GitHub. File CSV harus diunggah ke repository agar jadwal baru berlaku untuk semua pengguna QR.</p>
+  </section>
+  <footer>SPKLU NTB · Weekly roster generator</footer>
+</main>
+</body>
+</html>
