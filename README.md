@@ -43,8 +43,6 @@ SPKLU_NDNTB/
 
 `jadwal.csv` awal disiapkan untuk 1 Desember 2026 sampai 31 Desember 2027. Tanggal 1–6 Desember mengikuti rotasi minggu sebelumnya, sehingga Ilham yang tercatat bertugas; mulai Senin 7 Desember giliran Islah.
 
-> **Penting:** Nomor WhatsApp Islah dipertahankan dari file proyek sebelumnya. Nomor WhatsApp Ilham belum tersedia, sehingga kolomnya masih kosong. Isi nomor Ilham di halaman admin sebelum menerbitkan CSV agar Helpdesk dapat mengarahkan laporan kepada Ilham.
-
 ## Cara menggunakan Generator Jadwal
 
 1. Buka `https://pln-services.github.io/spklu-ntb/admin.html` setelah GitHub Pages aktif.
