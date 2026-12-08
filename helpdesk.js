@@ -71,7 +71,7 @@
       locationEl.textContent = location;
 
       const now = localParts();
-      const dateISO = `${now.year}-${now.month}-${now.day}`;
+      const dateISO = `${now.day}-${now.month}-${now.year}`;
       const time = `${now.hour}:${now.minute}`;
       const schedule = await getSchedule();
       const active = schedule.filter(row => isActive(row, dateISO, time));
