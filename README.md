@@ -47,7 +47,7 @@ SPKLU_NDNTB/
 
 ## Cara menggunakan Generator Jadwal
 
-1. Buka `https://islahulanwar.github.io/SPKLU_NDNTB/admin.html` setelah GitHub Pages aktif.
+1. Buka `https://pln-services.github.io/spklu-ntb/admin.html` setelah GitHub Pages aktif.
 2. Periksa nama dan nomor WhatsApp kedua teknisi.
 3. Isi nomor WhatsApp dengan format `62xxxxxxxxxx`, tanpa `+`, spasi, atau tanda baca.
 4. Atur tanggal Senin acuan, tanggal mulai/akhir, dan jam shift bila diperlukan.
@@ -62,7 +62,7 @@ Generator berjalan di browser. Karena situs GitHub Pages bersifat statis, halama
 
 1. Pengguna memindai QR Code di unit SPKLU.
 2. QR membuka URL dengan parameter lokasi, misalnya:
-   `https://islahulanwar.github.io/SPKLU_NDNTB/?id=SPKLU01`
+   `https://pln-services.github.io/spklu-ntb/?id=SPKLU01`
 3. Helpdesk membaca `list_SPKLU.csv` dan `jadwal.csv`.
 4. Tanggal dan jam diperiksa dalam zona waktu `Asia/Makassar`.
 5. Jika tepat satu teknisi aktif dan nomor WhatsApp valid, Helpdesk menyiapkan pesan dan mencoba membuka WhatsApp. Tombol manual juga tersedia sebagai fallback.
@@ -94,8 +94,8 @@ node --test tests/schedule-core.test.js
 2. Buka **Settings → Pages**.
 3. Pilih **Deploy from a branch**, branch `main`, folder `/ (root)`.
 4. Simpan dan tunggu proses deployment selesai.
-5. Helpdesk: `https://islahulanwar.github.io/SPKLU_NDNTB/`
-6. Generator: `https://islahulanwar.github.io/SPKLU_NDNTB/admin.html`
+5. Helpdesk: `https://pln-services.github.io/spklu-ntb/`
+6. Generator: `https://pln-services.github.io/spklu-ntb/admin.html`
 
 ## Catatan keamanan dan operasional
 
